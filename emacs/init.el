@@ -48,7 +48,6 @@
 (require 'init-dired)
 (require 'init-docview)
 (require 'init-dotenv)
-(require 'init-eaf)
 (require 'init-epub)
 (require 'init-eldoc)
 (require 'init-embark)
