@@ -183,4 +183,9 @@
   :straight (nushell-ts-mode :type git :host github :repo "herbertjones/nushell-ts-mode")
 )
 
+(use-package just-ts-mode
+  :straight t
+  ;; run just-ts-mode-install-grammar to install the ts grammar
+)
+
 (provide 'init-lsp)
